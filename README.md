@@ -21,20 +21,18 @@
 - ✅ **文件格式保留**：支持文本和Word 附件直传，排版格式完整保留；
 - ✅ **灵活接入**：标准 RESTful API，支持 **OEM 贴牌**与**私有化部署**。
 
----
-
-**核心理念：辅助文字润色自然化，不用于规避合规审查。** 改写结果由使用者自行核验，使用者承担全部内容责任。
-
-✅ **中文检测平台适配（知网降AI率、维普降AI率、万方降AI率）**：知网、维普、万方、格子达、大雅、朱雀、华宸、笔杆网、PaperPass、PaperFree、PaperYY、PaperRed 等
-✅ **英文检测平台适配**：Turnitin、Thenticate、ZeroGPT、GPTZero、Originality.ai、Winston AI、Copyleaks、Sapling.ai、Scribbr、Undetectable.ai
-✅ **兼容国内外 100+ AI 产品输出**：豆包、腾讯元宝、Kimi、DeepSeek、文心一言、通义千问、智谱清言、讯飞星火、腾讯混元、海螺 AI、夸克 AI、秘塔 AI 搜索、纳米 AI 搜索、360 智脑、WPS AI、ChatGPT、Claude、Gemini、Microsoft Copilot、Meta AI、Grok、Perplexity、Notion AI、Grammarly 等
-
-**统一标准**：提供标准化 RESTful 降 AIGC 率 API，同时开放 **OEM 贴牌、私有部署、策略定制** 能力，可快速嵌入自有产品，面向终端客户交付。
 
 ---
 
 ## 效果预览
 
+<img width="1882" height="1854" alt="2d0be8b7cf7868b15504c4a3760051e3" src="https://github.com/user-attachments/assets/1509afdc-c24b-47ba-aaec-8593f1ebd99d" />
+<img width="2814" height="1304" alt="image" src="https://github.com/user-attachments/assets/20cdbe6e-01fa-4acc-ba64-5843ffbb271a" />
+<img width="1630" height="1532" alt="image" src="https://github.com/user-attachments/assets/56cefe52-d51b-468d-a307-316df1178b7e" />
+<img width="1904" height="1184" alt="image" src="https://github.com/user-attachments/assets/383de0d6-ac77-4d89-a496-41857ea6e0f4" />
+<img width="2016" height="1258" alt="image" src="https://github.com/user-attachments/assets/e8442f0f-387b-4a1a-ad3f-f2f7b4e5bf98" />
+<img width="1898" height="1176" alt="image" src="https://github.com/user-attachments/assets/1cd84ec0-ea67-4f61-8265-875911f5ee19" />
+<img width="1502" height="1066" alt="image" src="https://github.com/user-attachments/assets/c4a4d9b0-d934-4be1-8640-731ca77e593f" />
 
 
 ---
