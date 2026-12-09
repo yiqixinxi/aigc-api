@@ -132,4 +132,5 @@ curl -o "result.docx" "$FILE_URL"
 - API 文档：[https://api.youxieai.cn/docs.html](https://api.youxieai.cn/docs.html)
 
 ## 联系我们
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5c316800-c09f-4d2c-8419-270208dae1cf" />
 
